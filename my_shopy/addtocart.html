@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <link rel="stylesheet" href="addtocart.css">
+    <script src="https://kit.fontawesome.com/92d70a2fd8.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+    <div class="header">
+        <p class="logo">My Shopy</p>
+        <div class="cart"><i class="fa-solid fa-cart-shopping"></i>
+            <p id="count">0</p>
+            <div id="logged_username" class="logged-username"></div>
+            <div id="user_logout_wrap">
+                <div></div>
+                <div><button class="login-btn" onclick="logout()">Logout</button></div>
+            </div>
+            <div id="user_login_wrap">
+                <button class="login-btn" onclick="showloginpopup()">login</button>
+            </div>
+        </div>
+    
+
+    </div>
+    <div class="container ">
+        <div id="root"></div>
+        <div class="sidebar">
+            <div class="head">
+                <p>My Cart</p>
+            </div>
+            <div id="cartItem">Your cart is empty</div>
+            <div class="foot">
+                <h3>Total</h3>
+                <h2 id="total">$ 0.00</h2>
+            </div>
+            <a href="./checkout.html"><button >checkout</button></a>
+        </div>
+    </div>
+    <footer>
+        <div class="footer">
+            <h3 class="lead">
+                Copyrights @2023
+            </h3>
+        </div>
+    </footer>
+    <div id="login-form">
+        <div class="close_btn">
+            <span><i onclick="closeform()" class="fa fa-window-close"></i></span>
+        </div>
+        <label for="username">Username:</label>
+        <input type="text" id="username" name="username">
+        <label for="password">Password:</label>
+        <input type="password" id="password" name="password">
+        <div class="submit">
+            <button onclick="submitForm()">Submit</button>
+        </div>
+    </div>
+    <script src="addtocart.js"></script>
+</body>
+
+</html>

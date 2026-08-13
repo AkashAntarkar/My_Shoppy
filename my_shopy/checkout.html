@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Checkout Page</title>
+  <link rel="stylesheet" href="styles.css">
+
+</head>
+<body>
+    <div class="header">
+        <p class="logo">My Shopy</p>
+        <div class="cart"><i class="fa-solid fa-cart-shopping"></i>
+            <p id="count">0</p>
+            <div id="logged_username" class="logged-username"></div>
+            <div id="user_logout_wrap">
+                <div></div>
+                <div><button class="login-btn" onclick="logout()">Logout</button></div>
+            </div>
+            <div id="user_login_wrap">
+                <button class="login-btn" onclick="showloginpopup()">login</button>
+            </div>
+        </div>
+    
+
+    </div>
+  <div class="container">
+    <h1>Checkout</h1>
+    <form id="checkout-form">
+      <div class="form-group">
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" required>
+      </div>
+      <div class="form-group">
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" required>
+      </div>
+      <div class="form-group">
+        <label for="address">Address</label>
+        <textarea id="address" name="address" rows="4" required></textarea>
+      </div>
+      <div class="form-group">
+        <label for="card-number">Card Number</label>
+        <input type="text" id="card-number" name="card-number" required>
+      </div>
+      <div class="form-group">
+        <label for="expiry-date">Expiry Date</label>
+        <input type="text" id="expiry-date" name="expiry-date" placeholder="MM/YYYY" required>
+      </div>
+      <div class="form-group">
+        <label for="cvv">CVV</label>
+        <input type="text" id="cvv" name="cvv" required>
+      </div>
+     <button type="submit">Place Order</button>
+    </form>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
